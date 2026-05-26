@@ -1,0 +1,3 @@
+customer_id,customer_name,phone,email,vehicle,plate,maintenance_due_date,maintenance_reason,preferred_workshop,notes
+test-001,Alejandro Zamora,+529878739834,test@example.com,Toyota Corolla,ABC123,2026-06-15,Regular maintenance,Main Workshop,Test call only
+test-002,Marcelo Herrera,+50584004290,,Toyota Corolla,NIC505,2026-06-15,Regular maintenance,Main Workshop,Test call only - Nicaragua
